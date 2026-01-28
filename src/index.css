@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* This block makes sure your colors work even if the plugin is struggling */
+@theme {
+  --color-accent: #00f2ff;
+  --color-background: #020617;
+}
+
+:root {
+  background-color: #020617;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.neon-glow {
+  color: #00f2ff;
+  text-shadow: 0 0 5px rgba(34, 211, 238, 0.8), 0 0 15px rgba(34, 211, 238, 0.3);
+}
