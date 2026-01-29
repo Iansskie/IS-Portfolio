@@ -294,7 +294,7 @@ export default function App() {
                 </div>
                 <div>
                   <h3 className="text-white font-bold mb-1">Email</h3>
-                  <a href="mailto:iansanchez@gmail.com" className="text-slate-400 hover:text-cyan-400 transition-colors">iansanchez@gmail.com</a>
+                  <a href="mailto:iansanchez.dev@gmail.com" className="text-slate-400 hover:text-cyan-400 transition-colors">iansanchez.dev@gmail.com</a>
                 </div>
               </div>
               <div className="flex items-start gap-4 group">
